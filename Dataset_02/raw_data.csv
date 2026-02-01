@@ -1,0 +1,9 @@
+Student_ID,Age,Gender,Study_Hours,Marks,Attendance,City
+101,20,Male,5,78,85,Lahore
+102,21,Female,?,82,90,Karachi
+103,,Male,3,65,75,Islamabad
+104,22,Female,4,,88,Lahore
+105,20,Male,6,91,92,
+106,21,Female,2,55,60,Karachi
+107,23,Male,8,110,95,Lahore
+108,22,Female,4,70,,Islamabad

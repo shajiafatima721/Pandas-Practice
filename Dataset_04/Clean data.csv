@@ -1,0 +1,11 @@
+Order_ID,Product,Quantity,Price_Each,Order_Date,Customer_Email
+101,Laptop,1,1200,2023-01-01,ali@gmail.com
+102,Laptop,2,1200,2023/01/01,ALI@gmail.com
+103,Smartphone,1,800,02-01-2023,sara@yahoo.com
+104,Smartphone,1,800,2023-01-03,sara@yahoo.com
+105,Tablet,3,300,03-01-2023,  noor@gmail.com
+106,Laptop,2,1200,03-01-2023,ali@gmail.com
+107,Watch,1,150,2023-01-05,ayyan@gmail.com
+108,Tablet,1,300,2023-01-06,Unknown
+101,Laptop,1,1200,2023-01-01,ali@gmail.com
+110,Headphones,5,50,2023-01-07,dua@outlook.com

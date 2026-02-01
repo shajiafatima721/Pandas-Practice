@@ -1,0 +1,6 @@
+employee_id,name,age,department,salary,joining_date,experience_years,email
+101,Ali,29,IT,50000.0,2021-05-10,3.0,ali@email.com
+102,Sara,28,HR,40000.0,2019-03-15,5.0,sara@email.com
+103,Ahmed,32,IT,45000.0,2020-08-20,2.0,unknown
+104,unknown,28,Finance,45000.0,2022-01-05,1.0,finance@example.com
+105,Hina,28,HR,48000.0,2026-01-01,2.0,hina@hr.com
